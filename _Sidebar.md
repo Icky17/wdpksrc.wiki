@@ -51,6 +51,6 @@
   - [Publish a package from Github](Publish-a-package-from-Github)
 - Resources
   - [Package Archs](Synology-and-SynoCommunity-Package-Architectures)
-  - [CPU Models](Architecture-per-Synology-model)
+  - [CPU Models](Architecture-per-WDMyCloud-model)
   - [Ports by Synology](Synology-Used-Ports)
   - [Ports by SynoCommunity packages](SynoCommunity-Used-Ports)
