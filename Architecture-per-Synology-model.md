@@ -3,7 +3,7 @@
 
 _Not complete, please feel free to add._
 
-An overview of which exact CPU is used per model can be found on the [Synology Wiki](https://www.synology.com/en-us/knowledgebase/DSM/tutorial/General/What_kind_of_CPU_does_my_NAS_have)
+An overview of which exact CPU is used per model can be found on the CLI / Terminal. Enter your NAS per SSH and type the command `cat /proc/cpuinfo` to find out which model your NAS has.
 
 
 
