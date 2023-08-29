@@ -1,1 +1,56 @@
-t
+- [[Home]]
+- [Packages](Package-Documentation-Index)
+  - [[Adminer]]
+  - [Beets](FAQ-beets)
+  - [[cloudflared]]
+  - [[Comskip]]
+  - [Debian Chroot](Debian-Chroot)
+  - [Deluge](FAQ-Deluge)
+  - [[Duplicity]]
+  - [dnscrypt-proxy](FAQ-dnscrypt-proxy)
+  - [FFmpeg](FAQ-FFmpeg)
+  - [FFsync](Firefox-Sync-Server-1.5)
+  - [Gstreamer](Gstreamer)
+  - [Google Authenticator](Google-Authenticator-PAM)
+  - [Home Assistant Core](FAQ-HomeAssistant)
+  - [[Jellyfin]]
+  - [[Kiwix]]
+  - [[matrix] Synapse homeserver](https://github.com/SynoCommunity/spksrc/wiki/Synapse-homeserver-package)
+  - [Mono](FAQ-Mono)
+  - [Mosh](FAQ-mosh)
+  - [Mosquitto](FAQ-Mosquitto)
+  - [[Node-Exporter]]
+  - [Radarr/Sonarr/Lidarr/Jackett](Radarr-Sonarr-Lidarr-Jackett)
+  - [[SaltStack]]
+  - [SickBeard Custom](FAQ-SickBeard-custom)
+  - [SynoCLI-Disk](FAQ-SynoCliDisk)
+  - [SynoCLI-Devel](FAQ-SynoCliDevel)
+  - [SynoCLI-File](FAQ-SynoCliFile)
+  - [SynoCLI-Kernel](FAQ-SynocliKernel-(usbserial,-linuxtv))
+  - [SynoCLI-Misc.](FAQ-SynoCliMisc)
+  - [SynoCLI-Monitor](FAQ-SynoCliMonitor)
+  - [SynoCLI-NET](FAQ-SynoCliNet)
+  - [Synogear](FAQ-synogear)
+- Concepts
+  - [Users and Permissions](Permission-Concept)
+  - [Permission Management](Permission-Management)
+  - [Package Update Policy](Package-Update-Policy)
+- [Development](Developers-HOW-TO)
+  - [DSM 7.0](DSM-7.0)
+  - [Package Server](Package-Server)
+  - [Package Migration](Package-Migration)
+  - [Package Specification](Package-Center-Specifications)
+  - [Generic Service Support](Service-Support)
+  - [Python Wheels](Using-wheels-to-distribute-Python-packages)
+  - SPK build
+    - [Makefile rules](Compile-and-build-rules)
+    - [Makefile variables](Makefile-variables)
+    - [PLIST](PLIST-files)
+    - [UI wizard](UI-Develop)
+  - [Documentation](Create-documentation)
+  - [Publish a package from Github](Publish-a-package-from-Github)
+- Resources
+  - [Package Archs](Synology-and-SynoCommunity-Package-Architectures)
+  - [CPU Models](Architecture-per-Synology-model)
+  - [Ports by Synology](Synology-Used-Ports)
+  - [Ports by SynoCommunity packages](SynoCommunity-Used-Ports)
